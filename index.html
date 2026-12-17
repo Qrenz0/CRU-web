@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRU | Club de Robótica UNAHUR</title>
+
+    <!-- Tipografías: Chakra Petch (títulos), Inter (texto), JetBrains Mono (etiquetas/fechas) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <!-- ================= 1. BARRA SUPERIOR VERDE ================= -->
+    <header class="navbar">
+      <div class="navbar-contenido">
+        <!-- Logo blanco sin fondo a la izquierda -->
+        <a href="#inicio" class="navbar-marca">
+          <img
+            src="assets/img/logo-CRU-transp-blanco.png"
+            alt="Logo CRU"
+            class="navbar-logo"
+          />
+        </a>
+
+        <!-- Botón hamburguesa para celulares -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+          ☰
+        </button>
+
+        <!-- Menú principal -->
+        <nav class="nav" id="nav-principal">
+          <ul class="nav-lista">
+            <li class="desplegable">
+              <button class="desplegable-btn" type="button">
+                SOBRE EL CLUB ▾
+                </button>
+                <ul class="sub-menu">
+                    <li><a href="#filosofia">Filosofía de trabajo</a></li>
+                    <li><a href="#estatuto">Estatuto y áreas</a></li>
+                    <li><a href="#coordinacion">Coordinación general</a></li>
+                </ul>
+            </li>
+
+            <li class="desplegable">
+              <button class="desplegable-btn" type="button">SUMATE ▾</button>
+              <ul class="sub-menu">
+                <li><a href="#sumate">Formulario de inscripción</a></li>
+                <li><a href="#contacto">Información de contacto</a></li>
+              </ul>
+            </li>
+
+            <li><a href="#avisos">AVISOS</a></li>
+            <li><a href="#recursos">RECURSOS</a></li>
+            <li><a href="#blogs">BLOG</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ================= 2. CONTENIDO PRINCIPAL DESLIZABLE ================= -->
+    <main>
+<!-- PORTADA (HERO) -->
+<section id="inicio" class="hero">
+  <!-- Franja con foto del robot difuminada atrás + Leyenda CRU nítida adelante -->
+  <div class="hero-banner">
+    <img
+      src="assets/img/leyenda-cru.png"
+      alt="Club de Robótica UNAHUR"
+      class="hero-logo"
+    />
+  </div>
+
+  <div class="contenedor hero-contenido">
+    <h1>Iniciativa de estudiantes, para estudiantes</h1>
+
+    <p class="hero-texto">
+      Espacio estudiantil <strong>abierto</strong> e <strong>interdisciplinario</strong> de robótica, electrónica e IA de la <strong>UNAHUR</strong>.
+      Impulsamos proyectos colaborativos, talleres gratuitos y representamos a la universidad pública  
+      en <strong>competencias</strong> y <strong>hackatones</strong>.
+    </p>
+
+    <div class="hero-acciones">
+      <a href="#sumate" class="btn btn-primario">Sumate al club</a>
+      <p class="hero-nota"><strong>No se requiere experiencia previa.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE EL CLUB -->
+<section id="sobre-el-club" class="seccion seccion-alt">
+  <div class="contenedor">
+    <span class="etiqueta-seccion">01 // INSTITUCIONAL</span>
+    <h2>Sobre el Club</h2>
+
+    <div class="grilla-3">
+      <article id="filosofia" class="tarjeta">
+        <h3>Filosofía de Trabajo</h3>
+        <p>
+          Aprendemos entre pares, con respeto y sin preguntas tontas. Cuidamos
+          los materiales y el espacio, y priorizamos resolver con lo que
+          sabemos: <em>primero que ande, después lo hacemos bonito</em>.
+        </p>
+        <ul class="lista-simple">
+          <li><strong>• Horizontalidad:</strong> todos a la misma altura</li>
+          <li><strong>• Acción:</strong> mejor hecho que perfecto</li>
+          <li><strong>• Cuidado:</strong> investigar antes de conectar</li>
+        </ul>
+      </article>
+
+      <article id="estatuto" class="tarjeta">
+        <h3>Estatuto y Áreas</h3>
+        <p>
+          Organización estudiantil sin fines de lucro vinculada al ITI.
+          Trabajamos en robótica, electrónica, IA aplicada, IoT y programación,
+          con talleres gratuitos y gestión transparente.
+        </p>
+        <a href="#" class="link-flecha" target="_blank" rel="noopener">
+          Leer estatuto completo (PDF / Drive) →
+        </a>
+      </article>
+
+      <article id="coordinacion" class="tarjeta">
+        <h3>Coordinación General</h3>
+        <p>
+          Conducción estudiantil electa por miembros activos, con decisiones
+          abiertas y rendición de cuentas anual.
+        </p>
+        <ul class="lista-simple">
+          <li><strong>Coordinación:</strong> Nombre 1</li>
+          <li><strong>Área Técnica:</strong> Nombre 2</li>
+          <li><strong>Comunicación:</strong> Nombre 3</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+      <!-- AVISOS Y COMPETENCIAS -->
+      <section id="avisos" class="seccion">
+        <div class="contenedor">
+          <span class="etiqueta-seccion">02 // AGENDA Y NOVEDADES</span>
+          <h2>Avisos y Competencias</h2>
+
+          <div class="lista-avisos">
+            <article class="aviso-item">
+              <span class="aviso-fecha">PRÓXIMAMENTE</span>
+              <div>
+                <h3>Reunión inicial del club</h3>
+                <p>
+                  Presentación de objetivos, grupos de trabajo y próximos pasos
+                  para quienes quieran sumarse.
+                </p>
+              </div>
+            </article>
+
+            <article class="aviso-item">
+              <span class="aviso-fecha">COMPETENCIAS</span>
+              <div>
+                <h3>Calendario y reglamentos</h3>
+                <p>
+                  Acá vamos a publicar fechas clave de inscripción, sedes y
+                  reglamentos de las competencias de robótica.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- LINKS DE TRABAJO -->
+      <section id="recursos" class="seccion seccion-alt">
+        <div class="contenedor">
+          <span class="etiqueta-seccion">03 // RECURSOS</span>
+          <h2>Links de Trabajo</h2>
+
+          <div class="grilla-links">
+            <a href="#" class="link-card" target="_blank" rel="noopener">
+              <strong>Google Drive</strong>
+              <span>Estatutos, documentación y archivos compartidos</span>
+            </a>
+
+            <a
+              href="https://github.com/Qrenz0/CRU-web"
+              class="link-card"
+              target="_blank"
+              rel="noopener"
+            >
+              <strong>GitHub</strong>
+              <span>Código fuente, repositorios y proyectos</span>
+            </a>
+
+            <a href="#" class="link-card" target="_blank" rel="noopener">
+              <strong>Reglamentos</strong>
+              <span>Normativas oficiales de competencias</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN DE BLOGS Y NOVEDADES -->
+      <section id="blogs" class="seccion">
+        <div class="contenedor">
+          <span class="etiqueta-seccion">04 // BITÁCORA</span>
+          <h2>Blogs y Novedades</h2>
+          <p class="intro-seccion">
+            Artículos, documentación y enlaces sobre lo que estamos trabajando
+            en el club.
+          </p>
+
+          <!-- En el siguiente paso, JavaScript llenará este bloque usando data/posts.json -->
+          <div id="lista-blogs" class="grilla-3">
+            <article class="tarjeta blog-card">
+              <span class="blog-fecha">DICIEMBRE 2026</span>
+              <h3>Bienvenidos al CRU</h3>
+              <p>
+                Presentamos oficialmente el club, nuestros estatutos y los
+                primeros proyectos en los que vamos a trabajar este
+                cuatrimestre.
+              </p>
+              <a href="#" class="link-flecha">Leer artículo →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUMATE Y CONTACTO -->
+      <section id="sumate" class="seccion seccion-cta">
+        <div class="contenedor cta-contenido">
+          <span class="etiqueta-seccion">05 // PARTICIPÁ</span>
+          <h2>Sumate al CRU</h2>
+          <p>
+            Completá el formulario de inscripción básico para recibir las
+            novedades de nuestras próximas reuniones y proyectos.
+          </p>
+          <a href="#" class="btn btn-primario" target="_blank" rel="noopener">
+            Ir al formulario de inscripción →
+          </a>
+
+          <div id="contacto" class="contacto-info">
+            <span>
+              <strong>Email:</strong>
+              <a href="mailto:clubroboticaunahur@gmail.com">
+                clubroboticaunahur@gmail.com
+              </a>
+            </span>
+            <span>
+              <strong>Instagram:</strong>
+              <a
+                href="https://www.instagram.com/cru.unahur/"
+                target="_blank"
+                rel="noopener"
+              >
+                @cru.unahur
+              </a>
+            </span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= 3. PIE DE PÁGINA ================= -->
+    <footer class="footer">
+      <div class="contenedor footer-contenido">
+        <p>CRU — Club de Robótica UNAHUR</p>
+        <div class="footer-links">
+          <a
+            href="https://github.com/Qrenz0/CRU-web"
+            target="_blank"
+            rel="noopener"
+          >
+            GitHub
+          </a>
+          <a
+            href="https://www.instagram.com/cru.unahur/"
+            target="_blank"
+            rel="noopener"
+          >
+            Instagram
+          </a>
+          <a href="mailto:clubroboticaunahur@gmail.com">Email</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/posts.js"></script>
+  </body>
+</html>
