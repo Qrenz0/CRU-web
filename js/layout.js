@@ -27,7 +27,7 @@ if (headerContenedor) {
               <ul class="sub-menu">
                 <li><a href="index.html#sobre-el-club">Filosofía de trabajo</a></li>
                 <li><a href="estatuto.html">Estatuto y áreas</a></li>
-                <li><a href="coordinacion.html">Coordinación general</a></li>
+                <li><a href="coordinacion.html">Equipo de Coordinación</a></li>
               </ul>
             </li>
 
