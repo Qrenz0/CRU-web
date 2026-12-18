@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bitácora y Píldoras | CRU</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="assets/img/favicon-cru.png" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <div id="header-sitio"></div>
+
+    <main>
+      <!-- ENCABEZADO TIPO BANNER -->
+      <section class="page-banner banner-blog">
+        <div class="contenedor page-banner-contenido">
+          <span class="etiqueta-seccion">BITÁCORA // RECURSOS</span>
+          <h1>Bitácora y Píldoras</h1>
+          <p>
+            Base de conocimientos abierta del club: micro-talleres presenciales
+            y guías técnicas para arrancar desde cero y avanzar a tu ritmo.
+          </p>
+        </div>
+      </section>
+
+      <!-- CÓMO APRENDEMOS EN EL CRU -->
+      <section class="seccion seccion-alt">
+        <div class="contenedor">
+          <span class="etiqueta-seccion">01 // DINÁMICA DE APRENDIZAJE</span>
+          <h2>Cómo aprendemos en el CRU</h2>
+
+          <div class="grilla-2">
+            <article class="tarjeta">
+              <span class="etiqueta-encuentro">PRESENCIAL · LABO TA-008</span>
+              <h3>Píldoras (Micro-talleres)</h3>
+              <p>
+                Explicaciones cortas de teoría y práctica en vivo de hasta 25
+                minutos durante los encuentros de los viernes. Son libres y
+                optativas: al cierre votamos el próximo tema y cualquiera puede
+                postularse para darlo.
+              </p>
+            </article>
+
+            <article class="tarjeta">
+              <span class="etiqueta-encuentro">VIRTUAL · ROADMAP ABIERTO</span>
+              <h3>Bitácora de Recursos</h3>
+              <p>
+                Guías y documentación escrita por miembros del club para
+                consultar en cualquier momento. Permite nivelar conceptos clave
+                y sirve como hoja de ruta para quienes se suman desde cero.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- LISTADO DE RECURSOS Y FILTROS -->
+      <section class="seccion">
+        <div class="contenedor">
+          <span class="etiqueta-seccion">02 // RECURSOS Y GUÍAS</span>
+          <h2>Artículos y Roadmap</h2>
+          <p class="intro-seccion">
+            Filtrá por temática para encontrar el recurso que necesitás.
+          </p>
+
+          <div id="filtros-bitacora" class="filtros-lista">
+            <button type="button" class="filtro-btn activo" data-categoria="Todos">
+              Todos
+            </button>
+            <button type="button" class="filtro-btn" data-categoria="Dinámica">
+              Dinámica
+            </button>
+            <button type="button" class="filtro-btn" data-categoria="Electrónica">
+              Electrónica
+            </button>
+            <button type="button" class="filtro-btn" data-categoria="Programación">
+              Programación
+            </button>
+            <button type="button" class="filtro-btn" data-categoria="Mecánica">
+              Mecánica
+            </button>
+            <button type="button" class="filtro-btn" data-categoria="Competencias">
+              Competencias
+            </button>
+          </div>
+
+          <!-- JavaScript llena automáticamente esta grilla desde data/posts.json -->
+          <div id="lista-bitacora" class="grilla-3"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-sitio"></div>
+
+    <script src="js/layout.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/posts.js"></script>
+  </body>
+</html>

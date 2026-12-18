@@ -1,0 +1,65 @@
+[
+  {
+    "id": "como-aprendemos-pildoras-y-bitacora",
+    "titulo": "Cómo aprendemos en el CRU: Píldoras, Bitácora y el Labo TA-008",
+    "fecha": "DICIEMBRE 2026",
+    "categoria": "Dinámica",
+    "nivel": "DESDE CERO",
+    "resumen": "Cómo se organiza el laboratorio los viernes, qué son las píldoras de 25 minutos y los primeros temas sugeridos para arrancar sin experiencia previa.",
+    "contenido": [
+      {
+        "tipo": "subtitulo",
+        "texto": "Disposición del Laboratorio TA-008"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Durante los encuentros presenciales de los viernes compartimos el Laboratorio con más gente. El espacio que pensamos para que convivan dos dinámicas a la vez: quienes quieran avanzar en sus proyectos cuentan con 2 mesas de trabajo, mientras que la mesa central puede atender lo que en el sector del pizarrón se este presentando."
+      },
+      {
+        "tipo": "imagen",
+        "src": "assets/img/ejemplo-mesas-labo.jpg",
+        "alt": "Disposición de mesas de trabajo, mesa central, pizarrón y proyector en el Laboratorio TA-008",
+        "pie": "Esquema del Aula TA-008: mesas de trabajo con enchufes y sector de pizarrón/proyector."
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "¿Cómo serían estas presentaciones?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las Píldoras son micro-talleres presenciales de teoría y práctica en vivo de no más de 25 minutos, orientados a destrabar dudas puntuales sin convertir el club en una clase tradicional. Es para aprender lo justo y necesario para avanzar en tu proyecto, sin convertir el taller en un curso."
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Participación libre: quien quiera agarrar materiales y trabajar en su proyecto puede hacerlo sin obligación de atender a la charla.",
+          "Temáticas votadas entre todos: al finalizar cada píldora, se propone y vota entre los presentes qué tema ver en el siguiente encuentro.",
+          "Aprendizaje entre pares: cualquier integrante puede postularse para investigar un tema y dar la próxima píldora."
+        ]
+      },
+      {
+        "tipo": "subtitulo",
+        "texto": "Roadmap inicial: primeras píldoras sugeridas"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Para quienes arrancan desde cero, estos son algunos de los temas disparadores con los que vamos a construir las primeras píldoras y guías escritas de la bitácora:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "¿Cuántas categorías hay en una competencia y en qué consisten? #Fue dada el 11/12/2026",
+          "¿Cómo usar el puerto serie de Arduino?",
+          "Fundamentos básicos de la electrónica",
+          "Fundamentos básicos de la programación y carga de códigos en Arduino IDE",
+          "¿Cómo se piensa y diseña un chasis?",
+          "Sensores: ¿conviene soldar o empalmar?"
+        ]
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "¿Querés proponer un tema para la próxima píldora? ¡Escribinos a nuestro correo y lo votamos entre todos!"
+      }
+    ]
+  }
+]

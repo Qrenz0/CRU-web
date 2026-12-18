@@ -48,8 +48,8 @@ if (headerContenedor) {
             </li>
 
             <li><a href="index.html#avisos">AVISOS</a></li>
-            <li><a href="index.html#recursos">RECURSOS</a></li>
-            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="index.html#recursos">LINKS</a></li>
+            <li><a href="blog.html">BITACORA</a></li>
           </ul>
         </nav>
       </div>
@@ -77,7 +77,12 @@ if (footerContenedor) {
           >
             Instagram
           </a>
-          <a href="mailto:clubroboticaunahur@gmail.com">Email</a>
+          <a href="mailto:clubroboticaunahur@gmail.com" 
+          target="_blank" 
+          rel="noopener"
+          >
+            Correo
+          </a>
         </div>
       </div>
     </footer>
