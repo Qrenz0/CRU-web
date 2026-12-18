@@ -49,7 +49,7 @@ if (headerContenedor) {
 
             <li><a href="index.html#avisos">AVISOS</a></li>
             <li><a href="index.html#recursos">LINKS</a></li>
-            <li><a href="blog.html">BITACORA</a></li>
+            <li><a href="blog.html">BITÁCORA</a></li>
           </ul>
         </nav>
       </div>
